@@ -1,13 +1,13 @@
 # SodaCanOptimization
 A Java-based optimization program that calculates the optimal radius and height of a cylindrical soda can to minimize material usage while maintaining a user-specified volume.
 
-##Project Purpose
-This project applies Java programming and Calculus I optimization to calculate the radius and height that minimize surface area of a soda can of a fixed volume given by the user.
+## Project Purpose
+This project applies Java programming and Calculus I optimization to calculate the radius and height that minimize the surface area of a soda can with a user-specified fixed volume.
 
-##How To Run
+## How To Run
 Compile and run sodacanOptimization using a Java development environment such as BlueJ.
 
-##Mathematics
+## Mathematics
 V - volume; r - radius; h- height; SA - surface area
 V = πr^2h --> h = V/(πr^2)
 SA = 2πr^2 + 2πrh 
@@ -21,5 +21,5 @@ r = cbrt(V/(2π))
 Assuming r will create a minimum
 Substitute r back into the earlier equation for h to get the optimized value of h
 
-##Project Status 
+## Project Status 
 Completed 
